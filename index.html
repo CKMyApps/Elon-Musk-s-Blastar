@@ -60,4 +60,12 @@
 <section id="breakScreen" hidden><h2 id="message"></h2><p id="summary"></p><div class="menu"><button class="primary" id="resume">RESUME</button><button data-page="home">MAIN MENU</button></div></section><footer><span>WEB EDITION</span><span id="status"></span></footer></main><script src="game.js"></script><!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"9d9104cbb1cb4f1a93ffa1e0dade2a8f"}'></script>
 <!-- End Cloudflare Web Analytics -->
+<!-- CK My Apps PWA -->
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./pwa-sw.js', {scope:'./'}).catch(error => console.warn('PWA registration unavailable', error));
+  });
+}
+</script>
 </html>
