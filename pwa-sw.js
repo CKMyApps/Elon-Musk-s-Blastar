@@ -1,6 +1,6 @@
 /* CK My Apps PWA — static files only, scoped to this app. */
 const PREFIX = "ckmyapps-pwa-elon-musk-s-blastar-";
-const CACHE = PREFIX + "821c7413ca-1";
+const CACHE = PREFIX + "821c7413ca-2";
 const BASE = self.registration.scope;
 const INDEX = new URL('index.html', BASE).href;
 const REQUIRED = [
